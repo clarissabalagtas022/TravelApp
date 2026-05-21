@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Road Trip Dreams</string>
+    <string name="tagline">Your next adventure awaits</string>
+    <string name="rating_4_8">4.8</string>
+    <string name="rating_4_5">4.5</string>
+    <string name="see_all">See all</string>
+    <string name="default_web_client_id" translatable="false">YOUR_CLIENT_ID_HERE</string>
+</resources>

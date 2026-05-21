@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_beige">#FAF5F0</color>
+    <color name="dark_brown">#2D1B14</color>
+    <color name="accent_orange">#E67E22</color>
+    <color name="text_gray">#757575</color>
+    <color name="card_bg_white">#FFFFFF</color>
+    <color name="tag_planning_bg">#FFF3E0</color>
+    <color name="tag_planning_text">#E67E22</color>
+    <color name="tag_completed_bg">#E8EAF6</color>
+    <color name="tag_completed_text">#3F51B5</color>
+    <color name="tag_generic_bg">#F5F5F5</color>
+    <color name="accent_brown">#8E3D21</color>
+    <color name="tag_nature_bg">#E0F2F1</color>
+    <color name="tag_nature_text">#00796B</color>
+    <color name="tag_roadside_bg">#FFF9C4</color>
+    <color name="tag_roadside_text">#FBC02D</color>
+    <color name="tag_adventure_bg">#FFEBEE</color>
+    <color name="tag_adventure_text">#C62828</color>
+    <color name="tag_culture_bg">#F3E5F5</color>
+    <color name="tag_culture_text">#7B1FA2</color>
+    <color name="tag_food_bg">#FFF3E0</color>
+    <color name="tag_food_text">#E67E22</color>
+    <color name="light_gray">#F2F2F2</color>
+    <color name="border_gray">#E0E0E0</color>
+    <color name="progress_bg">#E0D7D0</color>
+</resources>
